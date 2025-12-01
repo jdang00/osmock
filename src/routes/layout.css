@@ -1,2 +1,12 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
+
+@layer base {
+	html {
+		font-size: 20px;
+	}
+
+	body {
+		@apply text-lg md:text-xl;
+	}
+}
